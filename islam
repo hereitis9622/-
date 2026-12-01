@@ -1,0 +1,297 @@
+أهل الإسلام والتوحيد
+Ahl al-Islām wa at-Tawḥīd — Islamic Knowledge & Education Platform
+1. CORE PURPOSE AND MISSION
+
+Create a complete, professional, dignified, and easy-to-navigate Islamic educational application named أهل الإسلام والتوحيد (Ahl al-Islām wa at-Tawḥīd).
+
+The platform is dedicated to sharing authentic knowledge of Islam through the Noble Quran, verified authentic Hadith, Islamic teachings, structured educational courses, lectures, and comprehensive learning resources.
+
+Its mission is to:
+
+Teach people what Islam and Deen-e-Islam truly mean, starting from the foundations.
+Establish sound Islamic knowledge and firm Tawheed (Oneness of Allah).
+Present authentic Quranic verses and verified Hadith with proper references.
+Explain Islamic beliefs, worship, manners, and practical guidance.
+Respectfully and clearly identify, explain, and refute Bid'ahs (religious innovations) using authentic evidence.
+Provide organized classes and educational series for continuous learning.
+
+The application must look and function like a disciplined, well-managed educational institution.
+
+2. MANDATORY BILINGUAL NAMING SYSTEM
+
+Every Arabic title, heading, role, section, category, button, and navigation label MUST immediately include its English transliteration and English meaning in brackets.
+
+Required format:
+
+المُشْرِف العَام (Al-Mushrif Al-‘Āmm / General Supervisor & Head)
+
+القُرْآن والحَدِيث (Al-Qur’ān wa Al-Ḥadīth / Quran & Hadith Library)
+
+Never display an Arabic-only heading or label. Apply this rule consistently throughout the entire application, including navigation, dashboards, administrative controls, categories, and team hierarchy.
+
+3. STRICT OWNER-ONLY ACCESS AND SECURITY
+
+There must be only ONE authorized Owner / Administrator: the founder and General Supervisor.
+
+المُشْرِف العَام (Al-Mushrif Al-‘Āmm / General Supervisor & Head)
+
+Owner permissions:
+
+Add, edit, update, delete, reorder, publish, and unpublish all public content.
+Manage Quran and Hadith entries, educational topics, courses, lessons, announcements, schedules, Q&A, and team records.
+Manage organizational descriptions and administrative information.
+Preview the application exactly as ordinary visitors see it.
+Control all content and publishing decisions.
+
+Protect Owner Mode using secure authentication and an owner-only credential or authenticated session.
+
+All other users: STRICT READ-ONLY ACCESS.
+
+Visitors may:
+
+Browse and read all published content.
+Search and filter educational resources.
+View lessons, courses, schedules, and announcements.
+Bookmark and save content for personal reference.
+Track their own reading and learning progress.
+
+Visitors must NEVER be able to create, edit, delete, publish, reorder, or modify public content, team records, financial information, layouts, or application settings.
+
+Hide all administrative controls from visitors.
+
+Implement genuine server-side authorization, not merely hidden interface buttons. Only the authenticated Owner may modify shared application data.
+
+4. ORGANIZATIONAL STRUCTURE
+
+Create a dedicated organizational hierarchy displaying these six positions in the exact order below:
+
+1. المُشْرِف العَام (Al-Mushrif Al-‘Āmm / General Supervisor & Head)
+
+Founder and overall Head of Ahl al-Islām wa at-Tawḥīd.
+
+Responsibilities:
+
+Establishes the organization's vision and direction.
+Sets educational standards and approves teachings.
+Oversees classes, content, teams, and major decisions.
+Maintains overall institutional leadership.
+
+2. أَمِين الصُّنْدُوق والمَالِيَّة (Amīn Aṣ-Ṣundūq wa Al-Māliyyah / Treasurer & Finance Lead)
+
+Positioned directly below the General Supervisor.
+
+Responsibilities:
+
+Manages organizational funds and budgets.
+Tracks contributions, sponsorships, and expenses.
+Records application, hosting, and operational costs.
+Prepares financial reports for the Head.
+
+3. لَجْنَة البَحْث والمُحْتَوَى (Lajnat Al-Baḥth wa Al-Muḥtawā / Research & Content Committee)
+
+Responsibilities:
+
+Researches Quranic verses and authentic Hadith.
+Prepares properly referenced Islamic educational material.
+Develops structured lessons and research topics.
+Prepares evidence-based explanations of Tawheed and Bid'ahs.
+
+4. المُعَلِّمُون والدُّعَاة (Al-Mu‘allimūn wa Ad-Du‘āh / Teachers & Speakers)
+
+Responsibilities:
+
+Conduct classes, lectures, and educational sessions.
+Teach Islam, its pillars, and Deen-e-Islam.
+Explain Tawheed and practical Islamic guidance.
+
+5. فَرِيق الإِعْلَام والتَّصْمِيم (Farīq Al-I‘lām wa At-Taṣmīm / Media & Design Team)
+
+Responsibilities:
+
+Creates banners, posters, and educational cards.
+Produces class graphics and visual presentations.
+Supports audio/video editing and media preparation.
+
+6. فَرِيق التَّقْنِيَّة والإِشْرَاف (Farīq At-Taqniyyah wa Al-Ishrāf / Technology & Moderation Team)
+
+Responsibilities:
+
+Supports application maintenance and technical operations.
+Organizes and uploads approved content.
+Supports class streaming and scheduling.
+Maintains respectful and orderly community spaces.
+
+All six positions must be visually organized in a professional hierarchical chart. The Head must appear at the top, the Treasurer directly underneath, followed by the remaining departments.
+
+5. APPLICATION NAVIGATION AND MAIN SECTIONS
+
+Create an attractive dashboard with responsive mobile and desktop navigation.
+
+A. الرَّئِيسِيَّة (Ar-Ra’īsiyyah / Home Feed)
+
+Include:
+
+Welcome message and organization identity.
+Secure Owner Login / Admin Mode access.
+Daily Quran verse with translation and short explanation.
+Daily authentic Hadith with source and reference.
+Featured and recently published lessons.
+Upcoming classes and announcements.
+Quick navigation to every major section.
+Direct access to the organizational hierarchy.
+
+B. القُرْآن والحَدِيث (Al-Qur’ān wa Al-Ḥadīth / Quran & Hadith Library)
+
+Build a comprehensive searchable Islamic knowledge library.
+
+Include these categories:
+
+القُرْآن الكَرِيم (Al-Qur’ān Al-Karīm / The Noble Quran).
+الحَدِيث النَّبَوِي (Al-Ḥadīth An-Nabawī / Prophetic Hadith).
+العِبَادَات (Al-‘Ibādāt / Acts of Worship).
+الأَخْلَاق (Al-Akhlāq / Manners & Character).
+قَصَص ومَوَاعِظ (Qiṣaṣ wa Mawā‘iẓ / Stories & Reminders).
+المَوَاضِيع الإِسْلَامِيَّة (Al-Mawāḍī‘ Al-Islāmiyyah / General Islamic Topics).
+
+Each entry should support Arabic text, English translation, explanations, topic tags, and authentic references.
+
+Provide search and category filters.
+
+C. الدُّرُوس والمُحَاضَرَات (Ad-Durūs wa Al-Muḥāḍarāt / Classes & Lectures)
+
+Create a structured Islamic learning system featuring:
+
+Organized courses and educational series.
+Sequential modules and lessons.
+Recorded video and audio lessons.
+Written notes and study materials.
+Upcoming live classes and lectures.
+Class dates, times, topics, and announcements.
+Lesson completion and learning progression.
+
+Organize courses from foundational Islamic knowledge to advanced topics.
+
+D. العَقِيدَة والتَّوْحِيد (Al-‘Aqīdah wa At-Tawḥīd / Creed, Tawheed & Clarifying Bid'ahs)
+
+Create a dedicated educational section covering:
+
+Authentic Islamic Aqeedah.
+Tawheed and the Oneness of Allah.
+Foundations and principles of Deen-e-Islam.
+Essential Islamic beliefs and practices.
+Common misconceptions.
+Bid'ahs (religious innovations), their identification, and evidence-based clarification.
+Quranic and authentic Hadith references supporting explanations.
+
+Present everything systematically, respectfully, and with reliable evidence.
+
+E. الأسْئِلَة والأجْوِبَة (Al-As’ilah wa Al-Ajwibah / Questions & Answers)
+
+Include:
+
+Searchable Islamic questions and verified answers.
+Topics covering beliefs, worship, daily practices, and Bid'ahs.
+Quran and Hadith references wherever applicable.
+Organized categories and easy navigation.
+
+Only the Owner may publish, edit, or delete questions and answers. Visitors can read and search them.
+
+F. المَحْفُوظَات (Al-Maḥfūẓāt / Saved Items & Bookmarks)
+
+Provide personal viewer functionality for:
+
+Saving Quranic verses and Hadith.
+Bookmarking classes and lessons.
+Saving Aqeedah and Tawheed topics.
+Saving useful Q&A entries.
+Tracking reading history and learning progress.
+
+Personal bookmarks and progress must remain separate for each user and must never modify public content.
+
+G. الهَيْكَل التَّنْظِيمِي (Al-Haykal At-Tanẓīmī / Organizational Hierarchy & About)
+
+Display:
+
+The organization's identity and mission.
+Its educational objectives.
+All six organizational positions.
+Each position's responsibilities.
+A clear hierarchical organizational chart.
+6. OWNER DASHBOARD AND CONTENT MANAGEMENT
+
+Create a separate protected Owner Dashboard.
+
+Provide dedicated management interfaces for:
+
+Home Feed and announcements.
+Quran and Hadith library.
+Islamic educational topics.
+Classes, courses, and modules.
+Aqeedah, Tawheed, and Bid'ah explanations.
+Questions and answers.
+Class schedules and recordings.
+Organizational roles and descriptions.
+Financial records and reports.
+
+The Owner must be able to create, edit, delete, reorder, save, publish, and unpublish records.
+
+Include:
+
+Confirmation before destructive actions.
+Preview before publishing.
+Clear success/error feedback.
+Search and management filters.
+Automatic persistence of saved changes.
+A View as Visitor / Read-Only Preview feature.
+
+All published changes must become immediately visible to visitors.
+
+Use secure backend storage, authentication, database permissions, and backups. Financial information must remain private and accessible only to the Owner.
+
+7. VISUAL DESIGN AND USER EXPERIENCE
+
+Create a premium, calm, respectful Islamic visual identity.
+
+Color palette:
+
+Deep forest green and emerald green.
+Warm cream and off-white backgrounds.
+Subtle gold and sand accents.
+Dark charcoal typography.
+
+Design requirements:
+
+Elegant, clean, institutional appearance.
+Readable Arabic and English typography.
+Clear spacing and visual hierarchy.
+Attractive educational cards.
+Consistent icons and section layouts.
+Easy-to-understand navigation.
+Responsive mobile, tablet, and desktop layouts.
+Accessible contrast and comfortable reading experience.
+Minimal clutter and unnecessary decoration.
+
+Use a professional dashboard layout with a bottom navigation bar on mobile and suitable side or top navigation on desktop.
+
+8. TECHNICAL REQUIREMENTS AND FINAL EXPECTATIONS
+
+The application must be:
+
+Fully responsive and easy to navigate.
+Securely separated into Owner and Visitor experiences.
+Persistent, with saved public content retained after refreshing or reopening.
+Equipped with functional search, filters, bookmarks, and learning progress.
+Designed for future expansion.
+Organized with reliable content storage and proper database access controls.
+
+Never fabricate Quranic verses, Hadith, or religious references. Every published religious quotation must have an identifiable and trustworthy source. Clearly distinguish verified religious texts from explanations and educational commentary.
+
+FINAL OBJECTIVE
+
+Deliver a complete, polished, trustworthy Islamic educational institution application named:
+
+أهل الإسلام والتوحيد (Ahl al-Islām wa at-Tawḥīd)
+
+The Founder and General Supervisor must have exclusive control over all public content and institutional administration. Every other user must have strictly read-only access, with personal bookmarking and learning features.
+
+The final application should represent an organized Islamic educational organization dedicated to authentic knowledge, Quran, Sunnah, sound Tawheed, and the proper teaching of Deen-e-Islam.
